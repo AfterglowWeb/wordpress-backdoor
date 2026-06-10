@@ -1,7 +1,6 @@
 **Malware Analysis date: 20230527**<br>
 **Malware Spotted on early 202305**<br>
 **Type : Wordpress Backdoor**<br>
-**Author: Cedric Moris Kelly**<br>
 <br>
 *DISCLAIMER: This set of files is intended for malware analysis purposes only and should not be used for illegal activities.*
 
